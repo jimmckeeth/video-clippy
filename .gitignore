@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+
+# Per-video source, render, and browser-preview output.
+*.mkv
+*.mp4
+*.mov
+*.avi
+*.m4v
+build/
+previews/
+concat.txt
+
+# Local clipper state and video-specific playlists.
+state.json
+playlist.json
+*.playlist.json
+
+# Project-specific artwork/output for the current local video.
+bkw-background.*
+bkw-skipper.webp
+title.webp
